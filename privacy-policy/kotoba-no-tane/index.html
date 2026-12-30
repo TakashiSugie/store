@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ことばのたね プライバシーポリシー - SugieTechLab</title>
+  <meta name="description" content="「ことばのたね」のプライバシーポリシーです。">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://takashisugie.github.io/store/privacy-policy/kotoba-no-tane/">
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F6F5F1">
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1A2B">
+  <link rel="stylesheet" href="../../assets/app-pages.css">
+</head>
+<body data-app="kotoba-no-tane">
+  <main class="container">
+    <header class="page-header">
+      <span class="page-header__brand">SugieTechLab</span>
+      <h1 class="page-header__title"><span class="page-header__app">ことばのたね</span>プライバシーポリシー</h1>
+    </header>
+
+    <section class="section" id="introduction">
+      <h2 class="section__heading">このページについて</h2>
+      <div class="section__body">
+        <p>
+          本ページは、SugieTechLab(以下、「当方」)が提供する iPhone・iPad 用アプリ「ことばのたね」(以下、「本アプリ」)に固有の取り扱いを定めるものです。
+          ここに記載のない事項は、当方の<a href="../">共通のプライバシーポリシー</a>に従います。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="data-collection">
+      <h2 class="section__heading">本アプリが扱う情報</h2>
+      <div class="section__body">
+        <ul>
+          <li>保存した言葉と、出てきた文・出どころ・メモ・補足</li>
+          <li>言葉の解説(作り直す前の解説を含みます)・分野・タグ</li>
+          <li>ふりかえりの状態(覚えたかどうか、ふりかえった日時)</li>
+          <li>設定(ふりかえりの通知の有無と時刻など)</li>
+          <li>「広告を消す」(App 内課金)の購入状態(Apple が管理します)</li>
+        </ul>
+        <p>
+          本アプリは、氏名・メールアドレス・位置情報・連絡先などの入力や登録を求めません。アカウント登録もありません。
+          本アプリ自体はアクセス解析やクラッシュレポートの仕組みを組み込んでいません。
+          ふりかえりの通知は、端末の中で予約する通知で、当方のサーバーからは送りません。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="data-storage">
+      <h2 class="section__heading">保存場所と削除</h2>
+      <div class="section__body">
+        <p>
+          保存した言葉や解説は、お使いの端末の中に保存されます。機種変更に備えて、下の「バックアップと引き継ぎ」のとおり、サーバーにも保存します。
+        </p>
+        <p>
+          削除した言葉は「最近削除した項目」に入り、30 日たつと消えます。それより前に、ご自身で完全に削除することもできます。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="ai">
+      <h2 class="section__heading">AI の解説について</h2>
+      <div class="section__body">
+        <p>
+          解説を作るとき、本アプリは次の情報を Apple の Private Cloud Compute に送ります。
+        </p>
+        <ul>
+          <li>入力した言葉と、出てきた文</li>
+          <li>作り直すときは、前の解説と、入力した補足</li>
+          <li>表記をそろえるための、これまでに使ったタグ</li>
+        </ul>
+        <p>
+          送られた内容は解説を作るためだけに使われ、Apple は保存せず、Apple 自身も見られない仕組みと説明しています。当方にも届きません。
+          詳しくは <a href="https://www.apple.com/legal/privacy/data/ja/intelligence-engine/" target="_blank" rel="noopener noreferrer">Apple Intelligence とプライバシー</a> をご確認ください。
+        </p>
+        <p>
+          会社の機密や個人情報など、外部に送りたくない内容は入力しないでください。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="backup">
+      <h2 class="section__heading">バックアップと引き継ぎ</h2>
+      <div class="section__body">
+        <p>
+          機種変更のときに言葉を引き継げるよう、本アプリは次の情報を、Google の Firebase(Cloud Firestore。保存場所は東京リージョン)に自動でバックアップします。
+        </p>
+        <ul>
+          <li>保存した言葉と、出てきた文・出どころ・メモ・補足(「最近削除した項目」にあるものを含みます)</li>
+          <li>解説・分野・タグ・ふりかえりの状態と、それぞれの日時</li>
+          <li>バックアップの書き手を見分けるための匿名の ID(Firebase Authentication の匿名ログインで作られます)</li>
+        </ul>
+        <p>
+          バックアップは、設定の「データの引継ぎ」に表示される引き継ぎコード(12 文字)をもとにした名前で保存されます。コードそのものは送りません。
+          コードを知っている人は、バックアップを読み込めます。コードは人に教えないでください。
+          新しい端末でコードを入力すると、言葉を取り込み、以後はその端末がバックアップします。
+        </p>
+        <p>
+          バックアップは、設定の「データの引継ぎ」からいつでも削除できます(端末の中の言葉は消えません)。
+          削除したあとも本アプリを使い続けると、新しい引き継ぎコードで、あらためてバックアップします。
+          アプリを削除した場合など、ご自身で削除できないときは、設定に表示される「ユーザー ID」を添えてお問い合わせください。当方で削除します。
+          アプリを削除する前に、バックアップの削除か、ユーザー ID の控えをおすすめします。
+          Firebase での取り扱いは <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">Firebase のプライバシーとセキュリティ</a> をご確認ください。
+        </p>
+        <p>
+          このほか、本アプリは起動したときなどに、使える最も古いバージョンの番号を Firebase から読み込みます。このとき、保存した言葉は送りません。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="links">
+      <h2 class="section__heading">参考リンク</h2>
+      <div class="section__body">
+        <p>
+          言葉の詳細にある Wikipedia や Google のリンクを押すと、その言葉を検索するページが開きます。開いた先での取り扱いは、それぞれのサービスの定めに従います。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="support-mail">
+      <h2 class="section__heading">お問い合わせのメール</h2>
+      <div class="section__body">
+        <p>
+          設定の「お問い合わせ」を押すと、お使いのメールアプリで下書きが開きます。下書きには、調査に使う次の情報が入ります。
+        </p>
+        <ul>
+          <li>アプリのバージョンとビルド番号</li>
+          <li>端末の機種(例: iPhone16,2)と iOS のバージョン</li>
+          <li>AI の解説が使えるかどうか</li>
+          <li>「広告を消す」の購入の有無</li>
+          <li>ユーザー ID(バックアップの匿名の ID)</li>
+        </ul>
+        <p>
+          保存した言葉や解説は入りません。下書きは、お客様が内容を確かめて送信したときだけ当方に届きます。不要な行は消して送ることができます。
+          届いた情報は、お問い合わせへの回答と不具合の調査にだけ使います。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="advertising">
+      <h2 class="section__heading">広告について</h2>
+      <div class="section__body">
+        <p>
+          本アプリは、画面の下に Google AdMob による広告を表示します。
+          広告の配信のため、Google が端末や利用状況に関する情報(IP アドレス、端末の情報、広告の表示・操作の情報など)を収集する場合があります。
+          取り扱いの詳細は <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a> をご確認ください。
+        </p>
+        <p>
+          本アプリは、他社のアプリやウェブサイトをまたいだ追跡の許可(App Tracking Transparency)を求めません。そのため、広告のための端末の識別子(IDFA)は使われません。
+          広告は、お客様の興味・関心にもとづかない広告(非パーソナライズ広告)として依頼します。
+        </p>
+        <p>
+          保存した言葉や解説を、広告の配信のために Google へ渡すことはありません。
+          「広告を消す」を購入した場合、本アプリは広告を読み込まず、広告のための情報の送信も行いません。
+        </p>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <h2 class="section__heading">お問い合わせ</h2>
+      <div class="section__body">
+        <p>
+          本アプリに関するお問い合わせは、<a href="../../support/">サポート・お問い合わせ</a>のページからご連絡ください。
+        </p>
+      </div>
+    </section>
+
+    <footer class="page-footer">
+      <div class="page-footer__dates">
+        制定日: 2026年12月31日
+      </div>
+      <div class="page-footer__copyright">
+        &copy; 2026 SugieTechLab. All rights reserved.
+      </div>
+    </footer>
+  </main>
+</body>
+</html>
